@@ -1,0 +1,3 @@
+[submodule "hackathon_copenhagen"]
+	path = hackathon_copenhagen
+	url = https://github.com/aichemist-msca/hackathon_copenhagen.git
